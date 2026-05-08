@@ -1,0 +1,301 @@
+{
+  "name": "Arrows Go",
+  "domain": "arrowsgo.com",
+  "slug": "arrowsgo",
+  "genre": "Arcade",
+  "iframeUrl": "/game/index.html",
+  "seo": {
+    "title": "Arrows Go Online - Free Arrow Arcade Game, No Download",
+    "description": "Play Arrows Go free in your browser. Guide the moving arrow, change direction at the right moment, and avoid hazards. No download or account needed.",
+    "keywords": [
+      "Arrows Go",
+      "Arrows Go online",
+      "free arrow game",
+      "arrow arcade game",
+      "browser skill game",
+      "play arrows no download"
+    ]
+  },
+  "homepage": {
+    "heroHeadline": "Arrows Go - Free Arrow Arcade Game",
+    "heroSubtitle": "Guide the arrow, switch direction at the right moment, and stay clear of the hazards. Fast to learn, sharp to master.",
+    "lede": "Arrows Go is a free browser arcade game built around timing and focus. The arrow keeps moving, and your job is to change its direction before it meets a hazard. Each run is short, readable, and easy to restart.",
+    "stats": [
+      {
+        "value": "1",
+        "label": "Simple Control"
+      },
+      {
+        "value": "Fast",
+        "label": "Arcade Rounds"
+      },
+      {
+        "value": "0",
+        "label": "Downloads Needed"
+      },
+      {
+        "value": "100%",
+        "label": "Free Forever"
+      }
+    ],
+    "about": {
+      "kicker": "What is Arrows Go?",
+      "headline": "A clean timing game where one decision can save the run.",
+      "paragraph1": "Arrows Go keeps the rules simple: the arrow moves, obstacles appear, and you react by changing direction at the right moment. The challenge comes from rhythm, spacing, and staying calm when the screen gets busy.",
+      "paragraph2": "Because rounds restart quickly, the game is ideal for short sessions. You can play on desktop or mobile, learn from each mistake, and improve without signing in or installing an app."
+    },
+    "howToPlay": {
+      "headline": "Watch the arrow, time the turn, avoid the saws.",
+      "subheading": "Good runs come from steady timing instead of rushed clicks."
+    },
+    "steps": [
+      {
+        "icon": "folder",
+        "title": "Open the Game",
+        "desc": "Go to the Play page. Arrows Go loads directly in your browser with no installation."
+      },
+      {
+        "icon": "eye",
+        "title": "Read the Movement",
+        "desc": "Watch the arrow path and the hazard spacing before your first input."
+      },
+      {
+        "icon": "refresh",
+        "title": "Change Direction",
+        "desc": "Click or tap to switch the arrow direction at the exact moment you need a safer path."
+      },
+      {
+        "icon": "puzzle",
+        "title": "Stay in Rhythm",
+        "desc": "Avoid reacting too early. Short, controlled inputs keep the arrow away from danger."
+      },
+      {
+        "icon": "check-circle",
+        "title": "Restart and Improve",
+        "desc": "Each attempt teaches spacing and timing, so quick restarts are part of the practice loop."
+      }
+    ],
+    "categories": [
+      {
+        "name": "Beginner",
+        "icon": "star",
+        "color": "#10b981",
+        "bg": "#d1fae5",
+        "img": "/level-thumbs/category-1.webp"
+      },
+      {
+        "name": "Intermediate",
+        "icon": "target",
+        "color": "#3b82f6",
+        "bg": "#dbeafe",
+        "img": "/level-thumbs/category-2.webp"
+      },
+      {
+        "name": "Advanced",
+        "icon": "zap",
+        "color": "#f59e0b",
+        "bg": "#fef3c7",
+        "img": "/level-thumbs/category-3.webp"
+      },
+      {
+        "name": "Expert",
+        "icon": "trophy",
+        "color": "#8b5cf6",
+        "bg": "#ede9fe",
+        "img": "/level-thumbs/category-4.webp"
+      },
+      {
+        "name": "Master",
+        "icon": "crown",
+        "color": "#ef4444",
+        "bg": "#fee2e2",
+        "img": "/level-thumbs/category-5.webp"
+      }
+    ],
+    "features": [
+      {
+        "icon": "bolt",
+        "title": "Instant Play",
+        "desc": "The game runs in the browser with no download, account, or setup."
+      },
+      {
+        "icon": "target",
+        "title": "Timing Challenge",
+        "desc": "Success depends on clean reactions and smart direction changes."
+      },
+      {
+        "icon": "device",
+        "title": "Any Device",
+        "desc": "Play with mouse clicks on desktop or taps on mobile."
+      },
+      {
+        "icon": "image",
+        "title": "Readable Hazards",
+        "desc": "Clear arrow movement and obstacle spacing keep the action easy to follow."
+      },
+      {
+        "icon": "shield",
+        "title": "Safe Arcade Fun",
+        "desc": "No chat, no social posting, and no mature content."
+      },
+      {
+        "icon": "music",
+        "title": "Short Sessions",
+        "desc": "Quick rounds make it easy to play during a break."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is Arrows Go?",
+        "a": "Arrows Go is a free browser arcade game where you guide a moving arrow by changing direction and avoiding hazards."
+      },
+      {
+        "q": "Is Arrows Go free?",
+        "a": "Yes. It is free to play in the browser."
+      },
+      {
+        "q": "Does it work on mobile?",
+        "a": "Yes. The game works with touch controls and mouse controls."
+      },
+      {
+        "q": "Do I need an account?",
+        "a": "No account is required."
+      },
+      {
+        "q": "How do I play better?",
+        "a": "Watch the rhythm of the arrow and time each direction change instead of clicking too quickly."
+      },
+      {
+        "q": "Is it family friendly?",
+        "a": "Yes. The gameplay is simple arcade timing without mature content."
+      }
+    ],
+    "cta": {
+      "headline": "Ready to test your timing?",
+      "subtext": "Open Arrows Go and start a quick run in your browser."
+    }
+  },
+  "playPage": {
+    "howItWorksSubtitle": "Three steps to your first clean run",
+    "steps": [
+      {
+        "title": "Start the Run",
+        "desc": "Open the Play page and wait for the arrow to begin moving."
+      },
+      {
+        "title": "Tap to Turn",
+        "desc": "Use each tap or click to change direction and avoid the next hazard."
+      },
+      {
+        "title": "Keep Practicing",
+        "desc": "Restart quickly, learn the spacing, and aim for a smoother run."
+      }
+    ]
+  },
+  "faqPage": {
+    "items": [
+      {
+        "q": "What is Arrows Go?",
+        "a": "Arrows Go is a free browser arcade game where you guide a moving arrow by changing direction and avoiding hazards."
+      },
+      {
+        "q": "Is Arrows Go free?",
+        "a": "Yes. It is free to play in the browser."
+      },
+      {
+        "q": "Does it work on mobile?",
+        "a": "Yes. The game works with touch controls and mouse controls."
+      },
+      {
+        "q": "Do I need an account?",
+        "a": "No account is required."
+      },
+      {
+        "q": "How do I play better?",
+        "a": "Watch the rhythm of the arrow and time each direction change instead of clicking too quickly."
+      },
+      {
+        "q": "Is it family friendly?",
+        "a": "Yes. The gameplay is simple arcade timing without mature content."
+      }
+    ]
+  },
+  "howToPlayPage": {
+    "intro": "Arrows Go is a timing arcade game where a moving arrow must avoid hazards through careful direction changes.",
+    "steps": [
+      {
+        "title": "Start the Run",
+        "desc": "Open the Play page and wait for the arrow to begin moving."
+      },
+      {
+        "title": "Tap to Turn",
+        "desc": "Use each tap or click to change direction and avoid the next hazard."
+      },
+      {
+        "title": "Keep Practicing",
+        "desc": "Restart quickly, learn the spacing, and aim for a smoother run."
+      }
+    ],
+    "mechanic": {
+      "title": "Core Mechanic",
+      "desc": "One input changes the arrow direction. The challenge is choosing the right moment."
+    },
+    "difficultyProgression": "The first attempts teach movement rhythm. Later runs feel harder because hazards demand cleaner timing.",
+    "tips": [
+      {
+        "title": "Do not spam inputs",
+        "desc": "Extra clicks make the arrow harder to control."
+      },
+      {
+        "title": "Watch spacing",
+        "desc": "React to the distance between the arrow and hazards."
+      },
+      {
+        "title": "Stay centered",
+        "desc": "Keeping room on both sides gives you more options."
+      },
+      {
+        "title": "Restart calmly",
+        "desc": "Fast retries help you learn without frustration."
+      },
+      {
+        "title": "Play short sessions",
+        "desc": "Timing improves when you stay focused."
+      }
+    ]
+  },
+  "blog": {
+    "headline": "Guides & Strategy",
+    "subheading": "Practical tips for playing Arrows Go with more confidence.",
+    "introParagraph": "Read simple, useful guides about Arrows Go, from first moves to better planning habits.",
+    "posts": [
+      {
+        "slug": "getting-started",
+        "title": "Getting Started with Arrows Go",
+        "excerpt": "Learn the basic goal, controls, and first strategies for Arrows Go.",
+        "category": "Guide",
+        "readTime": "4 min read",
+        "date": "2026-01-01",
+        "icon": "map",
+        "sections": [
+          {
+            "heading": "What Is Arrows Go?",
+            "paragraphs": [
+              "Arrows Go is a free browser arcade game built around timing and focus. The arrow keeps moving, and your job is to change its direction before it meets a hazard. Each run is short, readable, and easy to restart.",
+              "Arrows Go is easy to open and quick to understand, but better results come from reading each level before acting."
+            ]
+          },
+          {
+            "heading": "First Tips",
+            "paragraphs": [
+              "Start slowly, watch how the board reacts, and use early rounds to learn the rhythm of the game.",
+              "Short focused sessions are often the best way to improve without turning the game into work."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "embedUrl": "https://html5.gamemonetize.co/y2qp0wr3xe2uw321nrlsikpmwkgl4ij5/",
+  "embedSource": "GameMonetize - Arrow Patrol"
+}
